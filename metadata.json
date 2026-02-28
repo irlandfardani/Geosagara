@@ -1,0 +1,5 @@
+{
+  "name": "Geo Sagara Tide Gauge Dashboard",
+  "description": "Comprehensive tide gauge monitoring dashboard for PT. Amman Mineral Nusa Tenggara (AMNT) with real-time data, maps, and analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
